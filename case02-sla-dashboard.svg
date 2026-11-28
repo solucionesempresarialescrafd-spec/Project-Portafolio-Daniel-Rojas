@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f5c518"/><stop offset=".5" stop-color="#ee9a34"/><stop offset="1" stop-color="#e0505e"/></linearGradient>
+<radialGradient id="glow" cx=".1" cy="0" r=".8"><stop offset="0" stop-color="#ee9a34" stop-opacity=".18"/><stop offset="1" stop-color="#ee9a34" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="#121010"/><rect width="1600" height="900" fill="url(#glow)"/>
+<text x="60" y="70" font-size="18" letter-spacing="4" fill="#ee9a34" font-weight="700">CASE 02 · HP INC.</text>
+<text x="60" y="118" font-size="40" font-weight="800" fill="#f6efe8">SLA Governance Dashboard — sample</text>
+<text x="60" y="156" font-size="20" fill="#b9ada2">Power BI reporting for 38 global accounts · District Manager, SDMs, PMs, Incident Managers, Sales, Account Team</text>
+<rect x="60.0" y="195" width="280.0" height="140" rx="16" fill="#1c1816" stroke="#ee9a34"/>
+<text x="84.0" y="267" font-size="46" font-weight="800" fill="url(#g)">95%</text><text x="84.0" y="303" font-size="17" fill="#b9ada2">Overall SLA compliance</text>
+<rect x="360.0" y="195" width="280.0" height="140" rx="16" fill="#1c1816" stroke="#ee9a34"/>
+<text x="384.0" y="267" font-size="46" font-weight="800" fill="url(#g)">38</text><text x="384.0" y="303" font-size="17" fill="#b9ada2">Global enterprise accounts</text>
+<rect x="660.0" y="195" width="280.0" height="140" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="684.0" y="267" font-size="46" font-weight="800" fill="url(#g)">93%</text><text x="684.0" y="303" font-size="17" fill="#b9ada2">On-site dispatch compliance</text>
+<rect x="960.0" y="195" width="280.0" height="140" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="984.0" y="267" font-size="46" font-weight="800" fill="url(#g)">96%</text><text x="984.0" y="303" font-size="17" fill="#b9ada2">Remote response compliance</text>
+<rect x="1260.0" y="195" width="280.0" height="140" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="1284.0" y="267" font-size="46" font-weight="800" fill="url(#g)">97%</text><text x="1284.0" y="303" font-size="17" fill="#b9ada2">Device operability</text>
+<rect x="60" y="360" width="860" height="440" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="88" y="404" font-size="22" font-weight="700" fill="#f6efe8">SLA compliance by month</text>
+<line x1="140" x2="880" y1="730.0" y2="730.0" stroke="#3a2f29"/><text x="128" y="736.0" font-size="15" fill="#b9ada2" text-anchor="end">85%</text>
+<line x1="140" x2="880" y1="633.3333333333334" y2="633.3333333333334" stroke="#3a2f29"/><text x="128" y="639.3333333333334" font-size="15" fill="#b9ada2" text-anchor="end">90%</text>
+<line x1="140" x2="880" y1="536.6666666666666" y2="536.6666666666666" stroke="#3a2f29"/><text x="128" y="542.6666666666666" font-size="15" fill="#b9ada2" text-anchor="end">95%</text>
+<line x1="140" x2="880" y1="440.0" y2="440.0" stroke="#3a2f29"/><text x="128" y="446.0" font-size="15" fill="#b9ada2" text-anchor="end">100%</text>
+<line x1="140" x2="880" y1="536.6666666666666" y2="536.6666666666666" stroke="#4ade80" stroke-dasharray="7 7" stroke-width="2"/><text x="892" y="404" font-size="15" fill="#4ade80" text-anchor="end">- - -  95% target</text>
+<rect x="161" y="595" width="63" height="135" rx="6" fill="url(#g)"/><text x="193" y="585" font-size="15" fill="#f6efe8" text-anchor="middle">92%</text><text x="193" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M1</text>
+<rect x="267" y="556" width="63" height="174" rx="6" fill="url(#g)"/><text x="299" y="546" font-size="15" fill="#f6efe8" text-anchor="middle">94%</text><text x="299" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M2</text>
+<rect x="373" y="575" width="63" height="155" rx="6" fill="url(#g)"/><text x="404" y="565" font-size="15" fill="#f6efe8" text-anchor="middle">93%</text><text x="404" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M3</text>
+<rect x="478" y="537" width="63" height="193" rx="6" fill="url(#g)"/><text x="510" y="527" font-size="15" fill="#f6efe8" text-anchor="middle">95%</text><text x="510" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M4</text>
+<rect x="584" y="517" width="63" height="213" rx="6" fill="url(#g)"/><text x="616" y="507" font-size="15" fill="#f6efe8" text-anchor="middle">96%</text><text x="616" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M5</text>
+<rect x="690" y="537" width="63" height="193" rx="6" fill="url(#g)"/><text x="721" y="527" font-size="15" fill="#f6efe8" text-anchor="middle">95%</text><text x="721" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M6</text>
+<rect x="795" y="537" width="63" height="193" rx="6" fill="url(#g)"/><text x="827" y="527" font-size="15" fill="#f6efe8" text-anchor="middle">95%</text><text x="827" y="758" font-size="15" fill="#b9ada2" text-anchor="middle">M7</text>
+<rect x="940" y="360" width="600" height="215" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="968" y="402" font-size="22" font-weight="700" fill="#f6efe8">Open cases by aging</text>
+<text x="968" y="448" font-size="16" fill="#b9ada2">0–2 days</text><rect x="1080" y="432" width="384" height="22" rx="5" fill="#ee9a34"/><text x="1474" y="449" font-size="16" fill="#f6efe8">48</text>
+<text x="968" y="482" font-size="16" fill="#b9ada2">3–5 days</text><rect x="1080" y="466" width="176" height="22" rx="5" fill="#ee9a34"/><text x="1266" y="483" font-size="16" fill="#f6efe8">22</text>
+<text x="968" y="516" font-size="16" fill="#b9ada2">6–10 days</text><rect x="1080" y="500" width="72" height="22" rx="5" fill="#e0505e"/><text x="1162" y="517" font-size="16" fill="#f6efe8">9</text>
+<text x="968" y="550" font-size="16" fill="#b9ada2">10+ days</text><rect x="1080" y="534" width="32" height="22" rx="5" fill="#e0505e"/><text x="1122" y="551" font-size="16" fill="#f6efe8">4</text>
+<rect x="940" y="590" width="600" height="210" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="968" y="632" font-size="17" font-weight="700" fill="#ee9a34">Account</text>
+<text x="1240" y="632" font-size="17" font-weight="700" fill="#ee9a34">SLA</text>
+<text x="1350" y="632" font-size="17" font-weight="700" fill="#ee9a34">Open</text>
+<text x="1440" y="632" font-size="17" font-weight="700" fill="#ee9a34">Escal.</text>
+<line x1="960" x2="1520" y1="644" y2="644" stroke="#3a2f29"/>
+<text x="968" y="668" font-size="17" font-weight="400" fill="#f6efe8">Account A</text>
+<text x="1240" y="668" font-size="17" font-weight="400" fill="#f6efe8">97%</text>
+<text x="1350" y="668" font-size="17" font-weight="400" fill="#f6efe8">6</text>
+<text x="1440" y="668" font-size="17" font-weight="400" fill="#f6efe8">0</text>
+<text x="968" y="704" font-size="17" font-weight="400" fill="#f6efe8">Account B</text>
+<text x="1240" y="704" font-size="17" font-weight="400" fill="#f6efe8">95%</text>
+<text x="1350" y="704" font-size="17" font-weight="400" fill="#f6efe8">9</text>
+<text x="1440" y="704" font-size="17" font-weight="400" fill="#f6efe8">1</text>
+<text x="968" y="740" font-size="17" font-weight="400" fill="#f6efe8">Account C</text>
+<text x="1240" y="740" font-size="17" font-weight="400" fill="#e0505e">91%</text>
+<text x="1350" y="740" font-size="17" font-weight="400" fill="#f6efe8">12</text>
+<text x="1440" y="740" font-size="17" font-weight="400" fill="#f6efe8">2</text>
+<text x="968" y="776" font-size="17" font-weight="400" fill="#f6efe8">Account D</text>
+<text x="1240" y="776" font-size="17" font-weight="400" fill="#f6efe8">94%</text>
+<text x="1350" y="776" font-size="17" font-weight="400" fill="#f6efe8">7</text>
+<text x="1440" y="776" font-size="17" font-weight="400" fill="#f6efe8">1</text>
+<text x="60" y="866" font-size="15" fill="#b9ada2" opacity=".85">Sample data showing the report layout. Real figures: 95% SLA compliance, 38 accounts. Other values are illustrative.</text>
+<text x="1540" y="866" font-size="15" fill="#b9ada2" text-anchor="end" opacity=".85">Daniel Rojas Rojas · PMO &amp; Service Delivery</text></svg>
