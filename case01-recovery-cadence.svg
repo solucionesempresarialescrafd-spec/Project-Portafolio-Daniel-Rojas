@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f5c518"/><stop offset=".5" stop-color="#ee9a34"/><stop offset="1" stop-color="#e0505e"/></linearGradient>
+<radialGradient id="glow" cx=".1" cy="0" r=".8"><stop offset="0" stop-color="#ee9a34" stop-opacity=".18"/><stop offset="1" stop-color="#ee9a34" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="#121010"/><rect width="1600" height="900" fill="url(#glow)"/>
+<text x="60" y="70" font-size="18" letter-spacing="4" fill="#ee9a34" font-weight="700">CASE 01 · HP INC.</text>
+<text x="60" y="118" font-size="40" font-weight="800" fill="#f6efe8">Weekly Recovery Cadence</text>
+<text x="60" y="156" font-size="20" fill="#b9ada2">Asset recovery through a client bankruptcy · 1,600 leased printers · U.S. healthcare organization</text>
+<rect x="60" y="200" width="345" height="170" rx="16" fill="#1c1816" stroke="#ee9a34"/>
+<circle cx="100" cy="245" r="20" fill="url(#g)"/><text x="100" y="252" font-size="20" font-weight="800" fill="#1a1210" text-anchor="middle">1</text>
+<text x="135" y="253" font-size="23" font-weight="700" fill="#f6efe8">Weekly negotiation</text>
+<text x="88" y="305" font-size="17" fill="#b9ada2">Meet 2 contacts from the client;</text><text x="88" y="331" font-size="17" fill="#b9ada2">agree pickup volumes per site</text>
+<path d="M408 285.0 l22 0" stroke="#ee9a34" stroke-width="2.5"/><path d="M426 279.0 l8 6 l-8 6" fill="none" stroke="#ee9a34" stroke-width="2.5"/>
+<rect x="435" y="200" width="345" height="170" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<circle cx="475" cy="245" r="20" fill="url(#g)"/><text x="475" y="252" font-size="20" font-weight="800" fill="#1a1210" text-anchor="middle">2</text>
+<text x="510" y="253" font-size="23" font-weight="700" fill="#f6efe8">Tuesday pickups</text>
+<text x="463" y="305" font-size="17" fill="#b9ada2">Collect the devices agreed</text><text x="463" y="331" font-size="17" fill="#b9ada2">for each site</text>
+<path d="M783 285.0 l22 0" stroke="#ee9a34" stroke-width="2.5"/><path d="M801 279.0 l8 6 l-8 6" fill="none" stroke="#ee9a34" stroke-width="2.5"/>
+<rect x="810" y="200" width="345" height="170" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<circle cx="850" cy="245" r="20" fill="url(#g)"/><text x="850" y="252" font-size="20" font-weight="800" fill="#1a1210" text-anchor="middle">3</text>
+<text x="885" y="253" font-size="23" font-weight="700" fill="#f6efe8">Thursday pickups</text>
+<text x="838" y="305" font-size="17" fill="#b9ada2">Collect the devices agreed</text><text x="838" y="331" font-size="17" fill="#b9ada2">for each site</text>
+<path d="M1158 285.0 l22 0" stroke="#ee9a34" stroke-width="2.5"/><path d="M1176 279.0 l8 6 l-8 6" fill="none" stroke="#ee9a34" stroke-width="2.5"/>
+<rect x="1185" y="200" width="345" height="170" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<circle cx="1225" cy="245" r="20" fill="url(#g)"/><text x="1225" y="252" font-size="20" font-weight="800" fill="#1a1210" text-anchor="middle">4</text>
+<text x="1260" y="253" font-size="23" font-weight="700" fill="#f6efe8">Track by site</text>
+<text x="1213" y="305" font-size="17" fill="#b9ada2">Recovered vs. pending per site</text><text x="1213" y="331" font-size="17" fill="#b9ada2">feeds next week's negotiation</text>
+<text x="60" y="408" font-size="17" fill="#b9ada2">↻ Repeated every week for 6 months, under a limited budget and a fixed window before the client&apos;s definitive closure.</text>
+<rect x="60" y="450" width="1480" height="370" rx="16" fill="#1c1816" stroke="#3a2f29"/>
+<text x="90" y="495" font-size="22" font-weight="700" fill="#f6efe8">Cumulative devices recovered</text>
+<text x="1510" y="495" font-size="16" fill="#b9ada2" text-anchor="end">Illustrative curve · final result is real</text>
+<line x1="170" x2="1450" y1="760.0" y2="760.0" stroke="#3a2f29"/><text x="156" y="766.0" font-size="15" fill="#b9ada2" text-anchor="end">0</text>
+<line x1="170" x2="1450" y1="702.5" y2="702.5" stroke="#3a2f29"/><text x="156" y="708.5" font-size="15" fill="#b9ada2" text-anchor="end">400</text>
+<line x1="170" x2="1450" y1="645.0" y2="645.0" stroke="#3a2f29"/><text x="156" y="651.0" font-size="15" fill="#b9ada2" text-anchor="end">800</text>
+<line x1="170" x2="1450" y1="587.5" y2="587.5" stroke="#3a2f29"/><text x="156" y="593.5" font-size="15" fill="#b9ada2" text-anchor="end">1,200</text>
+<line x1="170" x2="1450" y1="530.0" y2="530.0" stroke="#3a2f29"/><text x="156" y="536.0" font-size="15" fill="#b9ada2" text-anchor="end">1,600</text>
+<line x1="170" x2="1450" y1="530.0" y2="530.0" stroke="#e0505e" stroke-dasharray="8 8" stroke-width="2"/><text x="1450" y="520.0" font-size="15" fill="#e0505e" text-anchor="end">1,600 leased printers</text>
+<polygon points="170,760 170,760 383,726 597,685 810,645 1023,608 1237,580 1450,562 1450,760" fill="#ee9a34" opacity=".12"/><polyline points="170,760 383,726 597,685 810,645 1023,608 1237,580 1450,562" fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/>
+<text x="170.0" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Start</text>
+<text x="383.33333333333337" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Month 1</text>
+<text x="596.6666666666667" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Month 2</text>
+<text x="810.0" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Month 3</text>
+<text x="1023.3333333333334" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Month 4</text>
+<text x="1236.6666666666667" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Month 5</text>
+<text x="1450.0" y="790" font-size="15" fill="#b9ada2" text-anchor="middle">Month 6</text>
+<circle cx="1450.0" cy="562.2" r="8" fill="#e0505e"/><text x="1434.0" y="598.2" font-size="20" font-weight="800" fill="#f6efe8" text-anchor="end">≈1,376 recovered · ~86%</text>
+<text x="60" y="866" font-size="15" fill="#b9ada2" opacity=".85">Monthly curve is illustrative; the ~86% result and the weekly cadence are real.</text>
+<text x="1540" y="866" font-size="15" fill="#b9ada2" text-anchor="end" opacity=".85">Daniel Rojas Rojas · PMO &amp; Service Delivery</text></svg>
